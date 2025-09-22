@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Page</title>
+  <link href="home.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      color: black;
+      font-size: large;
+    }
+
+    table, th, td {
+      border: 1px solid #333;
+    }
+
+    th, td {
+      padding: 12px;
+    }
+
+    form {
+      width: 60%;
+      margin: 20px auto;
+      text-align: left;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      margin-bottom: 15px;
+    }
+
+    form input[type="submit"] {
+      width: auto;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+        <h1>RYOKO AGENCY</h1>
+    
+    <ul>
+       <li><nav><a href="home.html">Home</a></nav></li>
+       <li> <nav><a href="about.html">About</a></nav></li>
+        <li><nav><a href="service.html">Services</a></nav></li>
+        <li><nav> <a href="contact.html">Contact</a></nav></li>
+        <li><nav><a href="offer.html">offer</a></nav></li>
+        <li><nav><a href="login.html">Login</a></nav></li>
+    </ul>
+    </nav>
+
+  <h1>SERVICE PAGE</h1>
+  <p>Welcome to the service page. How can we assist you today?</p>
+  <p>We are providing the best services for your trip planning and execution with our expert team at affordable prices.</p>
+
+  <table>
+    <tr>
+      <th>Service</th>
+      <th>Description</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Flight Booking</td>
+      <td>We offer competitive prices on domestic and international flights.</td>
+      <td>1200 - 2200 per person</td>
+    </tr>
+    <tr>
+      <td>Hotel Reservations</td>
+      <td>Book from a wide range of hotels to suit your budget and preferences.</td>
+      <td>500 - 1500 per night</td>
+    </tr>
+    <tr>
+      <td>Tour Packages</td>
+      <td>Customized tour packages to popular destinations worldwide.</td>
+      <td>1300 - 22000 for family</td>
+    </tr>
+    <tr>
+      <td>Travel Insurance</td>
+      <td>Comprehensive travel insurance for peace of mind during your trip.</td>
+      <td>200 - 1000</td>
+    </tr>
+  </table>
+
+  <h3>Customize Your Trip</h3>
+  <form>
+    <label for="adults">Number of Adults:</label>
+    <input type="number" id="adults" name="adults" required>
+
+    <label for="children">Number of Children:</label>
+    <input type="number" id="children" name="children" required>
+
+    <label for="service">Select a Service:</label>
+    <select id="service" name="service">
+      <option value="flight">Flight Booking</option>
+      <option value="hotel">Hotel Reservations</option>
+      <option value="tour">Tour Packages</option>
+      <option value="insurance">Travel Insurance</option>
+    </select>
+
+    <label for="details">Additional Details:</label>
+    <textarea id="details" name="details" rows="4" placeholder="Enter any specific requirements or preferences"></textarea>
+
+    <input type="submit" value="Submit">
+  </form>
+
+</body>
+</html>

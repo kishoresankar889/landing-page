@@ -1,0 +1,58 @@
+body {
+    background: url("background.webp") no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    padding: 30px 25px;
+    border: 1px solid #0a0a0a;
+    border-radius: 15px;
+    background-color: darkkhaki;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: #4CAF50;
+    outline: none;
+    box-shadow: 0 0 6px #4CAF50;
+}
+
+button {
+    cursor: pointer;
+    background-color: #4c4c00;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 18px;
+    border: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #6b6b00;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+    form {
+        width: 90%;
+        padding: 25px 20px;
+    }
+}

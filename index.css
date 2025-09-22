@@ -1,0 +1,150 @@
+:root {
+    --main-color: darkkhaki;
+    --accent-color: maroon;
+    --text-color: #222;
+    --bg-color: #f8f8f8;
+    --radius: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background: var(--bg-color) url(bg2.jpg) no-repeat center/cover;
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--main-color);
+    padding: 15px 30px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav p.wel {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: black;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+    transform: scale(1.5);
+}
+
+
+p{
+    max-width: 2000px;
+    margin: 30px;
+    padding: 20px;
+    font-size: 1.5rem;
+    text-align: justify;
+    background: #fff8dc;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    
+}
+
+
+.image-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    width: 1000px;
+    overflow: hidden;
+}
+
+.image-con img,
+.travel {
+    max-width: 500px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.5s ease;
+}
+
+.image-con img:hover {
+    transform: scale(1.05);
+}
+
+
+.animate-down {
+    animation: moveDown 2s infinite alternate;
+}
+
+@keyframes moveDown {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(20px);
+        opacity: 0.7;
+    }
+}
+button {
+    display: inline-block;
+    background: var(--main-color);
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    border: 2px solid black;
+    box-shadow: 4px 4px 8px rgba(0,0,0,0.2);
+    margin: 15px;
+    cursor: pointer;
+    transition: background-color 0.4s ease, color 0.4s ease, transform 0.2s;
+}
+
+button:hover {
+    background-color: var(--accent-color);
+    color: white;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    p {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+
+    button {
+        width: 80%;
+    }
+}

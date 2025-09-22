@@ -1,0 +1,118 @@
+:root {
+  --main-color: #f4f4f4;
+  --accent-color: #4CAF50;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #d3d3d3;
+  line-height: 1.6;
+  color: #222;
+  padding: 20px;
+  background-image: url(bg.jpg);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--main-color);
+  padding: 15px 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav h1.ryoko {
+  color: black;
+  background-color: khaki;
+  padding: 5px 15px;
+  border-radius: 8px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--accent-color);
+  transform: scale(1.1);
+}
+
+header h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 40px 0;
+}
+
+.spot {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.spot img {
+  width: 60%;
+  max-width: 500px;
+  border-radius: var(--radius);
+  box-shadow: 5px 10px 18px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+}
+
+.spot img:hover {
+  transform: scale(1.05);
+}
+
+.spot p {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+button {
+  background-color: var(--accent-color);
+  color: black;
+  border: 2px solid var(--accent-color);
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  margin: 15px auto;
+  display: block;
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #3e8e41;
+  color: white;
+  transform: translateY(-3px);
+}
+
+button a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+h5 {
+  font-size: 1rem;
+  color: #444;
+}
